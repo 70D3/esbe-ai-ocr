@@ -76,3 +76,10 @@ Menyiapkan kelas `ReceiptPreprocessor` untuk meningkatkan kualitas foto/screensh
 - [ ] **Uji Batch Preprocessing:** Menjalankan `batch_preprocess` pada seluruh sampel gambar asli dan mengecek keterbacaan visual.
 - [ ] **Benchmark Metode OCR:** Membandingkan minimal 2 pendekatan pembacaan bukti (misalnya *PaddleOCR/EasyOCR + Regex* vs *Multimodal LLM API*) berdasarkan akurasi nominal (target $\ge 90\%$), akurasi ID transaksi (target $\ge 70\%$), dan waktu proses per gambar.
 - [ ] **Integrasi API:** Menghubungkan metode terbaik ke layanan FastAPI bersama tim AI Engineer & Backend.
+
+
+## 5. Cara Anggota Tim Menginstalnya Nanti
+Saat Adam, Hamid, atau Lutfy melakukan git pull, mereka cukup menjalankan satu perintah ini di dalam venv masing-masing:
+```bash
+pip install -r ai_ocr/requirements.txt
+```
